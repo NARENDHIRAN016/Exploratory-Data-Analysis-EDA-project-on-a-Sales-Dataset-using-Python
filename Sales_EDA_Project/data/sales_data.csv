@@ -1,0 +1,6 @@
+OrderID,Order_Date,Ship_Date,Product_Name,Category,Quantity,Sales,Discount,Profit,Region,Segment
+1001,2025-01-05,2025-01-08,Printer,Technology,2,400,0.1,50,East,Consumer
+1002,2025-02-10,2025-02-13,Desk,Office Supplies,1,200,0.05,30,West,Corporate
+1003,2025-03-15,2025-03-18,Chair,Furniture,3,450,0.2,60,South,Home Office
+1004,2025-04-20,2025-04-22,Monitor,Technology,1,300,0.15,40,East,Consumer
+1005,2025-05-25,2025-05-28,Pen,Office Supplies,10,50,0.0,10,West,Consumer
